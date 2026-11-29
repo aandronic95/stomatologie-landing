@@ -1,5 +1,7 @@
 /* Bara demo + watermark pentru temele de pe stomatologie.devhub.md */
 (function () {
+  /* Nu în previzualizarea din panou (iframe) */
+  try { if (window.self !== window.top || /[?&]preview=/.test(location.search)) return; } catch (e) { return; }
   var STORE = 'https://stan.store/devhubmd';
   var THEMES = [
     { id: 'lumen', name: 'Lumen', buy: STORE + '/p/site-pentru-clinic-stomatologic--lumen', tag: { ro: 'Clinică', en: 'Clinic', ru: 'Клиника', it: 'Studio', uk: 'Клініка' } },

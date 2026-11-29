@@ -316,3 +316,8 @@ address span { color: var(--muted) }
   *, *::before, *::after { transition-duration: .01ms !important }
 }
 @media (max-width: 640px) { .person__img { max-width: 300px; margin-inline: auto } }
+@media (max-width: 640px) {
+  .badges { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 32px; padding-top: 22px }
+  .badges dt { font-size: 28px }
+  .badges dd { font-size: 13px }
+}
