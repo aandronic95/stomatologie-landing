@@ -6,7 +6,8 @@
   var THEMES = [
     { id: 'lumen', name: 'Lumen', buy: STORE + '/p/site-pentru-clinic-stomatologic--lumen', tag: { ro: 'Clinică', en: 'Clinic', ru: 'Клиника', it: 'Studio', uk: 'Клініка' } },
     { id: 'smile', name: 'Smile Line', buy: STORE + '/p/site-ortodontie-smile-line', tag: { ro: 'Ortodonție', en: 'Orthodontics', ru: 'Ортодонтия', it: 'Ortodonzia', uk: 'Ортодонтія' } },
-    { id: 'azur', name: 'Azur', buy: STORE + '/p/site-turism-dentar-azur', tag: { ro: 'Turism dentar', en: 'Dental tourism', ru: 'Дентальный туризм', it: 'Turismo dentale', uk: 'Дентальний туризм' } }
+    { id: 'azur', name: 'Azur', buy: STORE + '/p/site-turism-dentar-azur', tag: { ro: 'Turism dentar', en: 'Dental tourism', ru: 'Дентальный туризм', it: 'Turismo dentale', uk: 'Дентальний туризм' } },
+    { id: 'bubble', name: 'Bubble', buy: STORE + '/p/site-stomatologie-pediatrica-bubble', tag: { ro: 'Pentru copii', en: 'For kids', ru: 'Детская', it: 'Per bambini', uk: 'Дитяча' } }
   ];
   var T = {
     ro: { all: 'Toate design-urile', demo: 'Demo', admin: 'Panoul de administrare', buy: 'Cumpără acest site · 99 €', buyShort: '99 €', turnkey: 'La cheie de la 300 €', nav: 'Alte design-uri demo' },
