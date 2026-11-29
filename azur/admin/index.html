@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Azur · Panou</title>
+<link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/fonts.css">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<header class="bar">
+  <div class="bar__brand"><span class="dot" aria-hidden="true"></span><b>Azur</b><span data-t="panel"></span></div>
+  <label class="bar__lang"><span data-t="contentLang"></span><select id="lang"></select></label>
+  <span class="bar__state" id="state"></span>
+  <div class="bar__actions">
+    <button type="button" class="b b--ghost only-m" id="togglePreview" data-t="preview"></button>
+    <button type="button" class="b b--ghost" id="more" aria-haspopup="true" aria-expanded="false">⋯</button>
+    <button type="button" class="b b--primary" id="publish" data-t="publish"></button>
+  </div>
+  <div class="menu" id="menu" hidden>
+    <button type="button" id="mSettings" data-t="settings"></button>
+    <button type="button" id="mExport" data-t="export"></button>
+    <button type="button" id="mImport" data-t="import"></button>
+    <button type="button" id="mReset" data-t="reset"></button>
+    <a href="../" target="_blank" rel="noopener" data-t="openSite"></a>
+    <label class="menu__ui"><span data-t="uiLang"></span><select id="uiLang"></select></label>
+  </div>
+</header>
+<div class="demo" id="demoNote" hidden></div>
+<div class="layout">
+  <nav class="side" id="side" aria-label="Secțiuni"></nav>
+  <main class="main" id="main"></main>
+  <section class="pv" id="pv">
+    <div class="pv__bar">
+      <div class="seg" role="group">
+        <button type="button" class="is-on" data-dev="desktop" data-t="desktop"></button>
+        <button type="button" data-dev="mobile" data-t="mobile"></button>
+      </div>
+      <button type="button" class="b b--ghost b--sm only-m" id="closePreview">×</button>
+    </div>
+    <div class="pv__frame" id="frameWrap"><iframe id="frame" title="Preview"></iframe></div>
+  </section>
+</div>
+<input type="file" id="importFile" accept="application/json,.json" hidden>
+<input type="file" id="imgFile" accept="image/*" hidden>
+
+<dialog class="dlg" id="settings">
+  <form method="dialog" class="dlg__body" id="settingsForm">
+    <h2 data-t="ghTitle"></h2>
+    <p class="muted" data-t="ghHelp"></p>
+    <ol class="muted steps" data-t-html="ghSteps"></ol>
+    <label class="f"><span data-t="ghOwner"></span><input name="owner" placeholder="utilizator" autocomplete="off"></label>
+    <label class="f"><span data-t="ghRepo"></span><input name="repo" placeholder="site-clinica" autocomplete="off"></label>
+    <label class="f"><span data-t="ghBranch"></span><input name="branch" placeholder="main" autocomplete="off"></label>
+    <label class="f"><span data-t="ghToken"></span><input name="token" type="password" placeholder="github_pat_…" autocomplete="off"></label>
+    <p class="msg" id="settingsMsg" hidden></p>
+    <div class="dlg__btns">
+      <button type="button" class="b b--ghost" id="ghDisconnect" data-t="disconnect"></button>
+      <span class="grow"></span>
+      <button type="button" class="b b--ghost" id="ghCancel" data-t="cancel"></button>
+      <button type="submit" class="b b--primary" id="ghSave" data-t="connect" value="save"></button>
+    </div>
+  </form>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="schema.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>
