@@ -3,4 +3,5 @@ Allow: /
 Disallow: /lumen/admin/
 Disallow: /smile/admin/
 Disallow: /azur/admin/
+Disallow: /bubble/admin/
 Sitemap: https://stomatologie.devhub.md/sitemap.xml

@@ -12,6 +12,8 @@ BUY_SMILE = 'https://stan.store/devhubmd/p/site-ortodontie-smile-line'
 TURNKEY_SMILE = 'https://stan.store/devhubmd/p/site-ortodontie-la-cheie-smile-line'
 BUY_AZUR = 'https://stan.store/devhubmd/p/site-turism-dentar-azur'
 TURNKEY_AZUR = 'https://stan.store/devhubmd/p/site-turism-dentar-la-cheie-azur'
+BUY_BUBBLE = 'https://stan.store/devhubmd/p/site-stomatologie-pediatrica-bubble'
+TURNKEY_BUBBLE = 'https://stan.store/devhubmd/p/site-stomatologie-pediatrica-la-cheie-bubble'
 PRICE, TURNKEY_FROM = 99, 300
 COUNTRIES = ['MD', 'RO', 'IT', 'UA', 'DE', 'GB', 'US']
 
@@ -39,9 +41,9 @@ T = {
    ('Cum ajung programările la noi?', 'Pe email prin Web3Forms (gratuit) sau în Telegram printr-un webhook. Pacienții pot scrie și pe WhatsApp, Viber sau suna direct.'),
    ('Pot pune domeniul meu?', 'Da. Adaugi fișierul CNAME și o înregistrare DNS; ghidul explică exact cum.'),
    ('Cine poate edita site-ul?', 'Oricine are tokenul GitHub al clinicii. Tokenul stă doar în browserul celui care editează.'),
-   ('Vor fi și alte design-uri?', "Da. Motorul e comun, iar design-urile noi se adaugă ca teme. Acum sunt trei: Lumen pentru clinici generale, Smile Line pentru ortodonție și Azur pentru turism dentar."),
+   ('Vor fi și alte design-uri?', "Da. Motorul e comun, iar design-urile noi se adaugă ca teme. Acum sunt patru: Lumen pentru clinici generale, Smile Line pentru ortodonție, Azur pentru turism dentar și Bubble pentru stomatologie pediatrică."),
   ],
-  designs_h="Design-uri", designs_lead="Trei stiluri, fiecare cu panou de administrare și 5 limbi. Alegi designul potrivit clinicii tale.", d_new="Nou", designs=[["Lumen", "Cald și liniștit, pentru clinici stomatologice generale: servicii, medici, prețuri și programare."], ["Smile Line", "Pentru ortodonție: comparație între aparate și alignere, etapele tratamentului, calculator de rate și înainte/după."], ["Azur", "Pentru turism dentar: calculator de economii față de țara pacientului, plan de tratament pe vizite, pachete cu cazare și transfer, formular pentru poze și radiografii."]], d_demo="Demo", d_admin="Panou", d_buy="Cumpără",
+  designs_h="Design-uri", designs_lead="Patru stiluri, fiecare cu panou de administrare și 5 limbi. Alegi designul potrivit clinicii tale.", d_new="Nou", designs=[["Lumen", "Cald și liniștit, pentru clinici stomatologice generale: servicii, medici, prețuri și programare."], ["Smile Line", "Pentru ortodonție: comparație între aparate și alignere, etapele tratamentului, calculator de rate și înainte/după."], ["Azur", "Pentru turism dentar: calculator de economii față de țara pacientului, plan de tratament pe vizite, pachete cu cazare și transfer, formular pentru poze și radiografii."], ["Bubble", "Pentru stomatologie pediatrică, jucăuș și colorat: test care recomandă vizita potrivită, pregătire pentru prima vizită, abonamente de familie și galerie înainte/după cu filtre."]], d_demo="Demo", d_admin="Panou", d_buy="Cumpără",
   footer='Site-uri pentru saloane de frumusețe', demo_label='Design Lumen · demo', langs='Limbi'),
  'en': dict(
   title='Dental clinic website with admin panel — €99',
@@ -66,9 +68,9 @@ T = {
    ('How do booking requests reach us?', 'By email through Web3Forms (free) or in Telegram through a webhook. Patients can also message on WhatsApp, Viber or call.'),
    ('Can I use my own domain?', 'Yes. Add a CNAME file and one DNS record; the guide explains how.'),
    ('Who can edit the site?', 'Anyone with the clinic\'s GitHub token. The token is stored only in the editor\'s browser.'),
-   ('Will there be other designs?', "Yes. The engine is shared and new designs are added as themes. There are three now: Lumen for general clinics, Smile Line for orthodontics and Azur for dental tourism."),
+   ('Will there be other designs?', "Yes. The engine is shared and new designs are added as themes. There are four now: Lumen for general clinics, Smile Line for orthodontics, Azur for dental tourism and Bubble for kids’ dentistry."),
   ],
-  designs_h="Designs", designs_lead="Three styles, each with an admin panel and 5 languages. Pick the design that fits your clinic.", d_new="New", designs=[["Lumen", "Warm and calm, for general dental clinics: services, doctors, prices and booking."], ["Smile Line", "For orthodontics: braces vs aligners comparison, treatment steps, monthly payment calculator and before/after."], ["Azur", "For dental tourism: savings calculator against the patient's country, visit-by-visit treatment plans, packages with stay and transfer, a form for photos and X-rays."]], d_demo="Demo", d_admin="Admin", d_buy="Buy",
+  designs_h="Designs", designs_lead="Four styles, each with an admin panel and 5 languages. Pick the design that fits your clinic.", d_new="New", designs=[["Lumen", "Warm and calm, for general dental clinics: services, doctors, prices and booking."], ["Smile Line", "For orthodontics: braces vs aligners comparison, treatment steps, monthly payment calculator and before/after."], ["Azur", "For dental tourism: savings calculator against the patient's country, visit-by-visit treatment plans, packages with stay and transfer, a form for photos and X-rays."], ["Bubble", "For kids’ dentistry, playful and colourful: a quiz that suggests the right visit, first-visit preparation, family plans and a filtered before/after gallery."]], d_demo="Demo", d_admin="Admin", d_buy="Buy",
   footer='Websites for beauty salons', demo_label='Lumen design · demo', langs='Languages'),
  'ru': dict(
   title='Сайт для стоматологии с панелью управления — 99 €',
@@ -93,9 +95,9 @@ T = {
    ('Как к нам приходят заявки?', 'На почту через Web3Forms (бесплатно) или в Telegram через webhook. Пациенты также могут написать в WhatsApp, Viber или позвонить.'),
    ('Можно подключить свой домен?', 'Да. Добавляете файл CNAME и одну DNS-запись; инструкция объясняет как.'),
    ('Кто может редактировать сайт?', 'Тот, у кого есть токен GitHub клиники. Токен хранится только в браузере редактора.'),
-   ('Будут другие дизайны?', "Да. Движок общий, новые дизайны добавляются как темы. Сейчас их три: Lumen для клиник общего профиля, Smile Line для ортодонтии и Azur для стоматологического туризма."),
+   ('Будут другие дизайны?', "Да. Движок общий, новые дизайны добавляются как темы. Сейчас их четыре: Lumen для клиник общего профиля, Smile Line для ортодонтии, Azur для стоматологического туризма и Bubble для детской стоматологии."),
   ],
-  designs_h="Дизайны", designs_lead="Три стиля, у каждого своя панель управления и 5 языков. Выберите дизайн под вашу клинику.", d_new="Новый", designs=[["Lumen", "Тёплый и спокойный, для стоматологий общего профиля: услуги, врачи, цены и запись."], ["Smile Line", "Для ортодонтии: сравнение брекетов и элайнеров, этапы лечения, калькулятор рассрочки и до/после."], ["Azur", "Для стоматологического туризма: калькулятор экономии по стране пациента, план лечения по визитам, пакеты с проживанием и трансфером, форма для фото и снимков."]], d_demo="Демо", d_admin="Панель", d_buy="Купить",
+  designs_h="Дизайны", designs_lead="Четыре стиля, у каждого своя панель управления и 5 языков. Выберите дизайн под вашу клинику.", d_new="Новый", designs=[["Lumen", "Тёплый и спокойный, для стоматологий общего профиля: услуги, врачи, цены и запись."], ["Smile Line", "Для ортодонтии: сравнение брекетов и элайнеров, этапы лечения, калькулятор рассрочки и до/после."], ["Azur", "Для стоматологического туризма: калькулятор экономии по стране пациента, план лечения по визитам, пакеты с проживанием и трансфером, форма для фото и снимков."], ["Bubble", "Для детской стоматологии, яркий и весёлый: тест, который подсказывает нужный визит, подготовка к первому визиту, семейные абонементы и галерея до/после с фильтрами."]], d_demo="Демо", d_admin="Панель", d_buy="Купить",
   footer='Сайты для салонов красоты', demo_label='Дизайн Lumen · демо', langs='Языки'),
  'it': dict(
   title='Sito per studio dentistico con pannello di gestione — 99 €',
@@ -120,9 +122,9 @@ T = {
    ('Come arrivano le prenotazioni?', 'Via email con Web3Forms (gratis) o su Telegram con un webhook. I pazienti possono anche scrivere su WhatsApp, Viber o chiamare.'),
    ('Posso usare il mio dominio?', 'Sì. Aggiungi un file CNAME e un record DNS; la guida spiega come.'),
    ('Chi può modificare il sito?', 'Chi ha il token GitHub dello studio. Il token resta solo nel browser di chi modifica.'),
-   ('Ci saranno altri design?', "Sì. Il motore è comune e i nuovi design si aggiungono come temi. Ora sono tre: Lumen per studi generali, Smile Line per l'ortodonzia e Azur per il turismo dentale."),
+   ('Ci saranno altri design?', "Sì. Il motore è comune e i nuovi design si aggiungono come temi. Ora sono quattro: Lumen per studi generali, Smile Line per l'ortodonzia, Azur per il turismo dentale e Bubble per la pedodonzia."),
   ],
-  designs_h="Design", designs_lead="Tre stili, ognuno con pannello di gestione e 5 lingue. Scegli il design adatto al tuo studio.", d_new="Nuovo", designs=[["Lumen", "Caldo e tranquillo, per studi dentistici generali: servizi, medici, prezzi e prenotazioni."], ["Smile Line", "Per l'ortodonzia: confronto tra apparecchi e allineatori, fasi del trattamento, calcolatore delle rate e prima/dopo."], ["Azur", "Per il turismo dentale: calcolatore del risparmio rispetto al paese del paziente, piano di cura per visite, pacchetti con alloggio e transfer, modulo per foto e radiografie."]], d_demo="Demo", d_admin="Pannello", d_buy="Acquista",
+  designs_h="Design", designs_lead="Quattro stili, ognuno con pannello di gestione e 5 lingue. Scegli il design adatto al tuo studio.", d_new="Nuovo", designs=[["Lumen", "Caldo e tranquillo, per studi dentistici generali: servizi, medici, prezzi e prenotazioni."], ["Smile Line", "Per l'ortodonzia: confronto tra apparecchi e allineatori, fasi del trattamento, calcolatore delle rate e prima/dopo."], ["Azur", "Per il turismo dentale: calcolatore del risparmio rispetto al paese del paziente, piano di cura per visite, pacchetti con alloggio e transfer, modulo per foto e radiografie."], ["Bubble", "Per la pedodonzia, allegro e colorato: un test che consiglia la visita giusta, preparazione alla prima visita, abbonamenti famiglia e galleria prima/dopo con filtri."]], d_demo="Demo", d_admin="Pannello", d_buy="Acquista",
   footer='Siti per saloni di bellezza', demo_label='Design Lumen · demo', langs='Lingue'),
  'uk': dict(
   title='Сайт для стоматології з панеллю керування — 99 €',
@@ -147,9 +149,9 @@ T = {
    ('Як до нас надходять заявки?', 'На пошту через Web3Forms (безкоштовно) або в Telegram через webhook. Пацієнти також можуть написати у WhatsApp, Viber або зателефонувати.'),
    ('Чи можна підключити свій домен?', 'Так. Додаєте файл CNAME та один DNS-запис; інструкція пояснює як.'),
    ('Хто може редагувати сайт?', 'Той, хто має токен GitHub клініки. Токен зберігається лише в браузері редактора.'),
-   ('Чи будуть інші дизайни?', "Так. Рушій спільний, нові дизайни додаються як теми. Зараз їх три: Lumen для клінік загального профілю, Smile Line для ортодонтії та Azur для стоматологічного туризму."),
+   ('Чи будуть інші дизайни?', "Так. Рушій спільний, нові дизайни додаються як теми. Зараз їх чотири: Lumen для клінік загального профілю, Smile Line для ортодонтії, Azur для стоматологічного туризму та Bubble для дитячої стоматології."),
   ],
-  designs_h="Дизайни", designs_lead="Три стилі, у кожного своя панель керування і 5 мов. Оберіть дизайн під вашу клініку.", d_new="Новий", designs=[["Lumen", "Теплий і спокійний, для стоматологій загального профілю: послуги, лікарі, ціни та запис."], ["Smile Line", "Для ортодонтії: порівняння брекетів та елайнерів, етапи лікування, калькулятор розстрочки та до/після."], ["Azur", "Для стоматологічного туризму: калькулятор економії щодо країни пацієнта, план лікування за візитами, пакети з проживанням і трансфером, форма для фото і знімків."]], d_demo="Демо", d_admin="Панель", d_buy="Купити",
+  designs_h="Дизайни", designs_lead="Чотири стилі, у кожного своя панель керування і 5 мов. Оберіть дизайн під вашу клініку.", d_new="Новий", designs=[["Lumen", "Теплий і спокійний, для стоматологій загального профілю: послуги, лікарі, ціни та запис."], ["Smile Line", "Для ортодонтії: порівняння брекетів та елайнерів, етапи лікування, калькулятор розстрочки та до/після."], ["Azur", "Для стоматологічного туризму: калькулятор економії щодо країни пацієнта, план лікування за візитами, пакети з проживанням і трансфером, форма для фото і знімків."], ["Bubble", "Для дитячої стоматології, яскравий і веселий: тест, що підказує потрібний візит, підготовка до першого візиту, сімейні абонементи й галерея до/після з фільтрами."]], d_demo="Демо", d_admin="Панель", d_buy="Купити",
   footer='Сайти для салонів краси', demo_label='Дизайн Lumen · демо', langs='Мови'),
 }
 
@@ -178,6 +180,9 @@ def ld(l, t):
         {'@type': 'Product', 'name': t['p1_name'] + ' — Azur', 'description': t['designs'][2][1], 'image': SITE + 'img/azur-desktop.webp', 'brand': {'@type': 'Brand', 'name': 'devhub.md'},
          'offers': {'@type': 'Offer', 'price': str(PRICE), 'priceCurrency': 'EUR', 'availability': 'https://schema.org/InStock', 'url': BUY_AZUR,
                     'hasMerchantReturnPolicy': policy, 'shippingDetails': ship}},
+        {'@type': 'Product', 'name': t['p1_name'] + ' — Bubble', 'description': t['designs'][3][1], 'image': SITE + 'img/bubble-desktop.webp', 'brand': {'@type': 'Brand', 'name': 'devhub.md'},
+         'offers': {'@type': 'Offer', 'price': str(PRICE), 'priceCurrency': 'EUR', 'availability': 'https://schema.org/InStock', 'url': BUY_BUBBLE,
+                    'hasMerchantReturnPolicy': policy, 'shippingDetails': ship}},
         {'@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in t['faq']]},
     ]
     return json.dumps({'@context': 'https://schema.org', '@graph': g}, ensure_ascii=False).replace('<', '\\u003c')
@@ -193,7 +198,7 @@ def page(l):
     p2 = ''.join(f'<li>{e(x)}</li>' for x in t['p2'])
     steps = ''.join(f'<li><span>{i + 1}</span><h3>{e(a)}</h3><p>{e(b)}</p></li>' for i, (a, b) in enumerate(t['steps']))
     faq = ''.join(f'<details{" open" if i == 0 else ""}><summary>{e(q)}</summary><p>{e(a)}</p></details>' for i, (q, a) in enumerate(t['faq']))
-    DES = [('lumen', 'lumen-desktop', BUY, False), ('smile', 'smile-desktop', BUY_SMILE, False), ('azur', 'azur-desktop', BUY_AZUR, True)]
+    DES = [('lumen', 'lumen-desktop', BUY, False), ('smile', 'smile-desktop', BUY_SMILE, False), ('azur', 'azur-desktop', BUY_AZUR, False), ('bubble', 'bubble-desktop', BUY_BUBBLE, True)]
     designs = ''.join(
         f'<li class="des{" des--new" if new else ""}"><a class="des__img" href="/{slug}/{path(l)}"><img src="/img/{img}.webp" width="1200" height="750" alt="{e(n)}" loading="lazy"></a>'
         f'<div class="des__b"><h3>{e(n)}{f" <em>{e(t[chr(100)+chr(95)+chr(110)+chr(101)+chr(119)])}</em>" if new else ""}</h3><p>{e(dsc)}</p>'
@@ -267,15 +272,15 @@ for l in LANGS:
     open(os.path.join(d, 'index.html'), 'w').write(page(l))
 open(os.path.join(ROOT, '404.html'), 'w').write(page('ro'))
 
-urls = [SITE + path(l) for l in LANGS] + [SITE + p + path(l) for p in ('lumen/', 'smile/', 'azur/') for l in LANGS]
+urls = [SITE + path(l) for l in LANGS] + [SITE + p + path(l) for p in ('lumen/', 'smile/', 'azur/', 'bubble/') for l in LANGS]
 def alts(prefix): return ''.join(f'<xhtml:link rel="alternate" hreflang="{x}" href="{SITE}{prefix}{path(x)}"/>' for x in LANGS)
 sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
-for prefix in ['', 'lumen/', 'smile/', 'azur/']:
+for prefix in ['', 'lumen/', 'smile/', 'azur/', 'bubble/']:
     for l in LANGS:
         sm.append(f'<url><loc>{SITE}{prefix}{path(l)}</loc>{alts(prefix)}</url>')
 sm.append('</urlset>')
 open(os.path.join(ROOT, 'sitemap.xml'), 'w').write('\n'.join(sm) + '\n')
-open(os.path.join(ROOT, 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\nDisallow: /lumen/admin/\nDisallow: /smile/admin/\nDisallow: /azur/admin/\nSitemap: {SITE}sitemap.xml\n')
+open(os.path.join(ROOT, 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\nDisallow: /lumen/admin/\nDisallow: /smile/admin/\nDisallow: /azur/admin/\nDisallow: /bubble/admin/\nSitemap: {SITE}sitemap.xml\n')
 open(os.path.join(ROOT, '.nojekyll'), 'w').write('')
 print('hub ok')
 
