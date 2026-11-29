@@ -1,0 +1,1 @@
+import{E as e,G as t,Gt as n,Ut as r,Y as i,ft as a}from"./index-l_ihoFGz.js";var o=i({__name:`Skeleton`,props:{class:{type:[Boolean,null,String,Object,Array]}},setup(i){let o=i;return(i,s)=>(a(),t(`div`,{"data-slot":`skeleton`,class:n(r(e)(`animate-pulse rounded-md bg-primary/10`,o.class))},null,2))}});export{o as t};

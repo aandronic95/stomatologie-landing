@@ -1,0 +1,1 @@
+import{x as e}from"./index-l_ihoFGz.js";function t(t){let n=`act.`+t.action,r=e(n);return(r===n?t.action:r)+(t.subject&&!t.action.startsWith(`auth.`)&&!t.action.startsWith(`profile.`)?` · `+t.subject:``)}export{t};

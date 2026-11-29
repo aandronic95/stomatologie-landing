@@ -1,0 +1,1 @@
+import{E as e,G as t,Gt as n,Ut as r,Y as i,ft as a,ht as o}from"./index-l_ihoFGz.js";var s=i({__name:`CardDescription`,props:{class:{type:[Boolean,null,String,Object,Array]}},setup(i){let s=i;return(i,c)=>(a(),t(`p`,{"data-slot":`card-description`,class:n(r(e)(`text-muted-foreground text-sm`,s.class))},[o(i.$slots,`default`)],2))}});export{s as t};

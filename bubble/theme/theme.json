@@ -1,0 +1,9 @@
+{
+  "id": "bubble",
+  "name": "Bubble",
+  "render": "BubbleRender",
+  "themeColor": "#FFFBF3",
+  "fontPreload": { "latin": "assets/fonts/rubik-latin-wght-normal.woff2", "cyrillic": "assets/fonts/rubik-cyrillic-wght-normal.woff2" },
+  "styles": ["assets/fonts.css", "assets/style.css"],
+  "scripts": ["content.js", "assets/render.js", "assets/app.js"]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "azur",
+  "name": "Azur",
+  "render": "AzurRender",
+  "themeColor": "#FDFBF7",
+  "fontPreload": { "latin": "assets/fonts/lora-latin-wght-normal.woff2", "cyrillic": "assets/fonts/lora-cyrillic-wght-normal.woff2" },
+  "styles": ["assets/fonts.css", "assets/style.css"],
+  "scripts": ["content.js", "assets/render.js", "assets/app.js"]
+}
