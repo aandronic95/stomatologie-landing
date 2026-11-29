@@ -138,11 +138,11 @@ ul, ol { margin: 0; padding: 0; list-style: none }
 .quiz__start p { font-size: 18px; color: var(--muted); max-width: 36ch }
 .quiz__big { width: 84px; height: 84px; border-radius: 50%; display: grid; place-items: center; background: var(--sun-bg); color: #E89B00 }
 .quiz__big svg { width: 44px; height: 44px; fill: var(--accent2) }
-.quiz__q { border: 0; margin: 0; padding: 0; min-width: 0 }
+.quiz__q { min-width: 0 }
 .quiz__step { font-size: 13px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--accent) }
 .quiz__bar { height: 10px; border-radius: 999px; background: var(--accent-soft); margin: 12px 0 22px; overflow: hidden }
 .quiz__bar span { display: block; height: 100%; border-radius: 999px; background: var(--accent); transition: width .4s }
-.quiz__q legend { padding: 0; font: 700 clamp(24px, 2.6vw, 30px)/1.2 var(--round); margin-bottom: 20px }
+.quiz__qt { font: 700 clamp(24px, 2.6vw, 30px)/1.2 var(--round); margin-bottom: 20px }
 .quiz__opts { display: grid; grid-template-columns: 1fr 1fr; gap: 12px }
 .opt { text-align: left; padding: 18px 20px; border-radius: var(--r-sm); border: 2px solid var(--line); background: var(--bg); font-weight: 800; font-size: 16px; cursor: pointer; transition: border-color .15s, transform .15s, background .15s }
 .opt:hover { border-color: var(--accent); background: var(--accent-soft); transform: translateY(-2px) }

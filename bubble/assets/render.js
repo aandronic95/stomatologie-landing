@@ -84,13 +84,13 @@
         '<div class="quiz__card" data-quiz>' +
           '<div class="quiz__start"><span class="quiz__big">' + icon('star') + '</span><p>' + T(q.text) + '</p><button type="button" class="btn btn--accent" data-quiz-start>' + T(q.start) + '</button></div>' +
           qs.map(function (x, i) {
-            return '<fieldset class="quiz__q" data-q="' + i + '" data-weight="' + (Number(x.weight) || 1) + '" hidden>' +
+            return '<div class="quiz__q" role="group" aria-labelledby="q' + i + '" data-q="' + i + '" data-weight="' + (Number(x.weight) || 1) + '" hidden>' +
               '<p class="quiz__step">' + T(q.step) + ' ' + (i + 1) + ' ' + T(q.of) + ' ' + qs.length + '</p>' +
               '<div class="quiz__bar"><span style="width:' + Math.round((i + 1) / qs.length * 100) + '%"></span></div>' +
-              '<legend>' + T(x.q) + '</legend>' +
+              '<h3 class="quiz__qt" id="q' + i + '">' + T(x.q) + '</h3>' +
               '<div class="quiz__opts">' + (x.options || []).map(function (o) { return '<button type="button" class="opt" data-to="' + esc(o.to) + '">' + T(o.text) + '</button>' }).join('') + '</div>' +
               (i ? '<button type="button" class="link quiz__back" data-quiz-back>← ' + T(q.back) + '</button>' : '') +
-            '</fieldset>'
+            '</div>'
           }).join('') +
           (q.results || []).map(function (r) {
             return '<div class="quiz__res" data-res="' + esc(r.id) + '" hidden><p class="quiz__step">' + T(q.result_kicker) + '</p><h3>' + T(r.title) + '</h3><p>' + T(r.text) + '</p>' +

@@ -53,6 +53,7 @@
       burger.setAttribute('aria-expanded', String(open)); html.classList.toggle('nav-open', open)
     })
     $$('#nav a').forEach(function (a) { a.addEventListener('click', function () { burger && burger.setAttribute('aria-expanded', 'false'); html.classList.remove('nav-open') }) })
+    var tp = $('[data-top]'); if (tp) tp.classList.toggle('is-stuck', window.scrollY > 16)
     if (!docWired) {
       docWired = true
       window.addEventListener('scroll', function () { var t = $('[data-top]'); if (t) t.classList.toggle('is-stuck', window.scrollY > 16) }, { passive: true })
